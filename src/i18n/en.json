@@ -1,0 +1,71 @@
+{
+  "app": {
+    "title": "Miniature Paint Compare",
+    "subtitle": "Acrylic paint color comparison and conversion tool"
+  },
+  "nav": {
+    "home": "Home",
+    "compare": "Compare",
+    "disclaimer": "Disclaimer"
+  },
+  "filter": {
+    "search": "Search colors...",
+    "brand": "Brand",
+    "line": "Line",
+    "type": "Type",
+    "all": "All"
+  },
+  "brand": {
+    "citadel": "Citadel",
+    "vallejo": "Vallejo Game Color",
+    "army-painter": "Army Painter Fanatic",
+    "ak": "AK 3rd Gen"
+  },
+  "type": {
+    "base": "Base",
+    "layer": "Layer",
+    "shade": "Shade",
+    "contrast": "Contrast",
+    "technical": "Technical",
+    "dry": "Dry",
+    "air": "Air",
+    "metallic": "Metallic",
+    "wash": "Wash",
+    "ink": "Ink",
+    "effect": "Effect"
+  },
+  "card": {
+    "addToCompare": "Add to compare",
+    "removeFromCompare": "Remove from compare",
+    "showConversions": "Show conversions",
+    "noHex": "No HEX info"
+  },
+  "compare": {
+    "title": "Compare Board",
+    "empty": "Add colors to compare (2-8)",
+    "clear": "Clear all",
+    "count": "{{count}} selected",
+    "max": "Maximum 8 colors can be compared"
+  },
+  "conversion": {
+    "title": "Conversion Matches",
+    "noData": "No conversion data available",
+    "similar": "Similar colors (ΔE based)",
+    "confidence": "Confidence",
+    "deltaE": "Color difference (ΔE)",
+    "source": "Source"
+  },
+  "disclaimer": {
+    "title": "Disclaimer & Sources",
+    "colorNote": "Color Swatch Notice",
+    "colorNoteText": "Color swatches shown on this website are for reference only. Actual paint colors may appear differently depending on monitor settings, primer, paint thickness, and lighting conditions.",
+    "trademark": "Trademark Notice",
+    "trademarkText": "Citadel, Vallejo, Army Painter, and AK Interactive are registered trademarks of their respective companies. This website is not affiliated with, sponsored by, or endorsed by these companies.",
+    "dataSources": "Data Sources",
+    "dataSourcesText": "Conversion data is based on community sources and publicly available information. Accuracy is not guaranteed, and actual testing is recommended before important projects.",
+    "links": "Related Links"
+  },
+  "footer": {
+    "madeWith": "Made with ❤️ for miniature painters"
+  }
+}

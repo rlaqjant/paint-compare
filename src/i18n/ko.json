@@ -1,0 +1,71 @@
+{
+  "app": {
+    "title": "미니어처 도료 비교",
+    "subtitle": "아크릴 도료 색상 비교 및 컨버전 도구"
+  },
+  "nav": {
+    "home": "홈",
+    "compare": "비교",
+    "disclaimer": "면책 조항"
+  },
+  "filter": {
+    "search": "색상 검색...",
+    "brand": "브랜드",
+    "line": "라인",
+    "type": "타입",
+    "all": "전체"
+  },
+  "brand": {
+    "citadel": "시타델",
+    "vallejo": "발레호 게임 컬러",
+    "army-painter": "아미 페인터 파나틱",
+    "ak": "AK 3세대"
+  },
+  "type": {
+    "base": "베이스",
+    "layer": "레이어",
+    "shade": "셰이드",
+    "contrast": "콘트라스트",
+    "technical": "테크니컬",
+    "dry": "드라이",
+    "air": "에어",
+    "metallic": "메탈릭",
+    "wash": "워시",
+    "ink": "잉크",
+    "effect": "이펙트"
+  },
+  "card": {
+    "addToCompare": "비교에 추가",
+    "removeFromCompare": "비교에서 제거",
+    "showConversions": "컨버전 보기",
+    "noHex": "HEX 정보 없음"
+  },
+  "compare": {
+    "title": "비교 보드",
+    "empty": "비교할 색상을 추가하세요 (2~8개)",
+    "clear": "전체 삭제",
+    "count": "{{count}}개 선택됨",
+    "max": "최대 8개까지 비교 가능합니다"
+  },
+  "conversion": {
+    "title": "컨버전 매칭",
+    "noData": "컨버전 데이터가 없습니다",
+    "similar": "유사색 추천 (ΔE 기반)",
+    "confidence": "일치도",
+    "deltaE": "색상 차이 (ΔE)",
+    "source": "출처"
+  },
+  "disclaimer": {
+    "title": "면책 조항 및 출처",
+    "colorNote": "색상칩 안내",
+    "colorNoteText": "본 웹사이트에 표시된 색상칩은 참고용입니다. 실제 도료 색상은 모니터 설정, 프라이머, 도포 두께, 조명 조건 등에 따라 다르게 보일 수 있습니다.",
+    "trademark": "상표 고지",
+    "trademarkText": "Citadel, Vallejo, Army Painter, AK Interactive는 각 회사의 등록 상표입니다. 본 웹사이트는 해당 회사들과 제휴, 후원 또는 승인 관계가 없습니다.",
+    "dataSources": "데이터 출처",
+    "dataSourcesText": "컨버전 데이터는 커뮤니티 소스와 공개된 자료를 기반으로 합니다. 정확도는 보장되지 않으며, 중요한 작업 전에는 실제 테스트를 권장합니다.",
+    "links": "관련 링크"
+  },
+  "footer": {
+    "madeWith": "Made with ❤️ for miniature painters"
+  }
+}

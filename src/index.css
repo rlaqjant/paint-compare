@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --color-citadel: #dc2626;
+  --color-vallejo: #2563eb;
+  --color-army-painter: #16a34a;
+  --color-ak: #9333ea;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900 min-h-screen;
+}
+
+.brand-citadel { @apply bg-red-600 text-white; }
+.brand-vallejo { @apply bg-blue-600 text-white; }
+.brand-army-painter { @apply bg-green-600 text-white; }
+.brand-ak { @apply bg-purple-600 text-white; }
+
+.brand-citadel-light { @apply bg-red-100 text-red-800 border-red-300; }
+.brand-vallejo-light { @apply bg-blue-100 text-blue-800 border-blue-300; }
+.brand-army-painter-light { @apply bg-green-100 text-green-800 border-green-300; }
+.brand-ak-light { @apply bg-purple-100 text-purple-800 border-purple-300; }
