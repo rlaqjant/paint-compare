@@ -45,7 +45,7 @@ export function CompareBoard({ paints, onRemove, onClear }: CompareBoardProps) {
       <div className="flex gap-2 mb-4 overflow-x-auto pb-2">
         {paints.map((paint) => {
           const displayName =
-            i18n.language === 'ko' ? paint.name_ko : paint.name_en;
+            i18n.language === 'ko' && paint.name_ko ? paint.name_ko : paint.name_en;
           return (
             <div
               key={paint.id}
@@ -93,7 +93,7 @@ export function CompareBoard({ paints, onRemove, onClear }: CompareBoardProps) {
                   {paints.map((paint) => (
                     <th key={paint.id} className="p-2 text-center">
                       <span className="truncate max-w-[60px] block">
-                        {i18n.language === 'ko' ? paint.name_ko : paint.name_en}
+                        {i18n.language === 'ko' && paint.name_ko ? paint.name_ko : paint.name_en}
                       </span>
                     </th>
                   ))}
@@ -103,7 +103,7 @@ export function CompareBoard({ paints, onRemove, onClear }: CompareBoardProps) {
                 {paints.map((paint1, i) => (
                   <tr key={paint1.id}>
                     <td className="p-2 font-medium">
-                      {i18n.language === 'ko' ? paint1.name_ko : paint1.name_en}
+                      {i18n.language === 'ko' && paint1.name_ko ? paint1.name_ko : paint1.name_en}
                     </td>
                     {paints.map((paint2, j) => {
                       if (i === j) {

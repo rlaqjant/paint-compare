@@ -25,7 +25,7 @@ export function ConversionModal({
   onClose,
 }: ConversionModalProps) {
   const { t, i18n } = useTranslation();
-  const displayName = i18n.language === 'ko' ? paint.name_ko : paint.name_en;
+  const displayName = i18n.language === 'ko' && paint.name_ko ? paint.name_ko : paint.name_en;
 
   // Group conversions by target brand
   const conversionsByBrand = conversions.reduce((acc, conv) => {
@@ -123,7 +123,7 @@ export function ConversionModal({
                           />
                           <div className="flex-1 min-w-0">
                             <p className="text-sm font-medium text-gray-900 truncate">
-                              {i18n.language === 'ko'
+                              {i18n.language === 'ko' && targetPaint.name_ko
                                 ? targetPaint.name_ko
                                 : targetPaint.name_en}
                             </p>
@@ -181,7 +181,7 @@ export function ConversionModal({
                       />
                       <div className="flex-1 min-w-0">
                         <p className="text-sm font-medium text-gray-900 truncate">
-                          {i18n.language === 'ko'
+                          {i18n.language === 'ko' && similarPaint.name_ko
                             ? similarPaint.name_ko
                             : similarPaint.name_en}
                         </p>

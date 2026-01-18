@@ -25,3 +25,9 @@ dist-ssr
 
 # Private notes
 PRIVATE_NOTES.md
+
+# Backup files
+*.bak
+
+# Pipeline output
+scripts/output/
